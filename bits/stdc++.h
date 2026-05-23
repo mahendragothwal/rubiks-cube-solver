@@ -1,6 +1,4 @@
-//
 
-//
 
 #ifndef STDC_H
 #define STDC_H

@@ -1,6 +1,3 @@
-//
-
-//
 
 #include <bits/stdc++.h>
 //#include "Model/RubiksCube3dArray.cpp"
